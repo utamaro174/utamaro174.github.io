@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rocky Privacy Policy</title>
+<!-- tools/play_pages.py で docs/play/*.md から生成。直接編集しない -->
+<style>
+:root { --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --line: #d1d9e0; --accent: #1f6feb; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --line: #3d444d; --accent: #4493f8; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg);
+  font-family: system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  line-height: 1.8; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; line-height: 1.4; margin: 8px 0 4px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+p, li { overflow-wrap: anywhere; }
+ul { padding-left: 1.4em; }
+a { color: var(--accent); }
+.lang { text-align: right; font-size: .9rem; }
+.updated { color: var(--muted); font-size: .9rem; }
+.choose { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+.choose a { display: inline-block; padding: 12px 20px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<p class="lang"><a href="privacy.html" hreflang="ja">日本語</a></p>
+<h1>Rocky Privacy Policy</h1>
+<p class="updated">Last updated: December 29, 2026</p>
+<p>&quot;Rocky — Blocker for Studying&quot; (the &quot;App&quot;) helps you focus by making apps and websites you choose unavailable for a set time. This policy explains how the Android version distributed on Google Play handles your information. The Japanese version is the official text; this English version is provided for convenience.</p>
+<h2>1. Where information is stored</h2>
+<p>What you register in the App (blocked apps and sites, schedules, settings) and what the App records (time spent per app, focus time, number of blocks and so on) are stored only on your device. They are never sent to the developer&#x27;s servers. There is no account registration.</p>
+<h2>2. Accessibility (AccessibilityService)</h2>
+<p>The App uses Android&#x27;s accessibility feature to block the apps you choose. The App explains this and asks for your consent before use.</p>
+<ul>
+  <li>It reads the name of the app currently on screen, to check whether it is blocked and to total usage time.</li>
+  <li>Only when you use page or keyword rules, breaks for website blocks, or &quot;Web history&quot;, it reads the URL and title of the page open in the browser. These are recorded on the device only if you turn on &quot;Web history&quot; (off by default).</li>
+  <li>It shows the block screen over blocked apps and closes their picture-in-picture windows.</li>
+</ul>
+<p>What is read is never sent off the device and is never used for advertising. You can turn accessibility off at any time in the device settings.</p>
+<h2>3. VPN (VpnService)</h2>
+<p>The App uses Android&#x27;s VPN feature to block the websites you register. The App explains this and asks for your consent before use.</p>
+<ul>
+  <li>The VPN works only inside your device. The App does not connect to any external VPN server.</li>
+  <li>Only while a website block is running, the App checks website name lookups (DNS) on the device. Blocked sites are refused; all others are passed unchanged to the DNS server your device normally uses. If it does not respond, public DNS servers (Cloudflare 1.1.1.1, Google 8.8.8.8) are used.</li>
+  <li>The App does not look at page contents or any traffic other than DNS.</li>
+  <li>Only the names and times of blocked sites are recorded on the device for statistics. Other lookups are not recorded.</li>
+</ul>
+<p>Nothing handled by the VPN is sent to the developer or used for advertising.</p>
+<h2>4. Other permissions</h2>
+<ul>
+  <li>Display over other apps: to show the block screen.</li>
+  <li>Notifications: to tell you about block starts and schedules.</li>
+  <li>Run at startup and in the background: to start blocks on schedule even after a restart.</li>
+  <li>Internet: for website blocking, checking the clock against time servers, showing ads and checking purchases.</li>
+</ul>
+<h2>5. Export and import</h2>
+<p>Files made with &quot;Backup&quot; and &quot;Match with PC&quot; are saved where you choose. If you choose a cloud folder, the file is stored by that cloud service. The developer never receives these files.</p>
+<h2>6. Advertising</h2>
+<p>The App shows ads using Google AdMob: a banner at the bottom of the App&#x27;s screens, and full-screen ads when you switch screens (starting one month after installation). The App never shows ads on the block screen or over other apps. No ads are shown while you use Premium (see 7).</p>
+<p>To show ads, Google and its partners may automatically collect and use the following information from your device:</p>
+<ul>
+  <li>the device&#x27;s advertising ID and IP address (used to estimate the general area)</li>
+  <li>information such as device and OS type, app version and language</li>
+  <li>records of ad views and taps, and information about app performance and problems</li>
+</ul>
+<p>These are used to deliver ads, measure their effect and prevent fraud. What you register in the App, usage time, web history, and anything handled through accessibility or the VPN are never used for advertising. Ad content is limited to general audiences (G).</p>
+<p>For how Google handles information, see <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">https://policies.google.com/technologies/partner-sites</a> . You can delete the advertising ID or turn off personalized ads in your device settings (Settings → Google → Ads).</p>
+<h2>7. Premium (no ads)</h2>
+<p>Premium is available as a subscription that renews every month or as a one-time purchase; both remove ads. Purchases, payments and cancellations are handled by Google Play, and the developer never receives payment information such as card numbers. The App asks Google Play for the purchase status and stores the result on the device.</p>
+<p>You can cancel the subscription at any time from &quot;Subscriptions&quot; in Google Play. After cancelling, you can use Premium until the end of the period you have paid for.</p>
+<h2>8. Children&#x27;s privacy</h2>
+<p>The App is not directed at children under 13.</p>
+<h2>9. Deleting data</h2>
+<p>The App&#x27;s data is removed from the device when you uninstall the App. You can delete exported files yourself from where you saved them.</p>
+<h2>10. Changes to this policy</h2>
+<p>Changes are published on this page. Important changes are also announced on the App&#x27;s store page.</p>
+<h2>11. Contact</h2>
+<ul>
+  <li>Developer: Study-Site</li>
+  <li>Email: <a href="mailto:info@study-site.com" rel="noopener">info@study-site.com</a></li>
+</ul>
+</main>
+</body>
+</html>
